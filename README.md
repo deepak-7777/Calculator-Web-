@@ -23,7 +23,7 @@ The purpose of this project is to practice core web technologies by building a f
 * Responsive layout design
 
 ---
-
+ 
 ## 🛠️ Tech Used
 
 * HTML5
